@@ -81,6 +81,22 @@ GangsInfo = {
 		}
 	};
 
+		CosmicAstral = {
+		GangName = "Cosmic Astral",
+		GroupID = 393805211,
+		MinRank = 1,
+		Health = 2000,
+		Colors = {
+			[1] = { TextColor = Color3.new(1, 1, 1), TextStrokeColor = Color3.fromRGB(255, 255, 255) },
+			[2] = { TextColor = Color3.new(0, 0, 0), TextStrokeColor = Color3.fromRGB(0, 0, 0) },
+			[3] = { TextColor = Color3.new(0, 0, 0), TextStrokeColor = Color3.fromRGB(0, 0, 0) },
+		},
+		GangItens = {
+			Raio = { MinRank = 1 },
+			Kokusen = { MinRank = 1 },
+		}
+	};
+
 	OverLords = {
 		GangName = "Overlord's",
 		GroupID = 36082827,
