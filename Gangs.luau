@@ -287,7 +287,7 @@ GangsInfo = {
 		GangItens = {
 			EletricDash = { MinRank = 1 },
 			Kokusen = { MinRank = 1 },
-			SusanooEspada = { MinRank = 1 },
+			['Susanoo Sword']  = { MinRank = 1 },
 		}
 	};
 	
@@ -304,7 +304,7 @@ GangsInfo = {
 		GangItens = {
 			EletricDash = { MinRank = 1 },
 			Kokusen = { MinRank = 1 },
-			SusanooEspada = { MinRank = 1 },
+			['Susanoo Sword']  = { MinRank = 1 },
 		}
 	};
 
@@ -648,7 +648,7 @@ GangsInfo = {
 			[3] = { TextColor = Color3.fromRGB(0, 0, 0), TextStrokeColor = Color3.fromRGB(22, 66, 171) },
 		},
 		GangItens = {
-			SusanooEspada = { MinRank = 1 },
+			['Susanoo Sword']  = { MinRank = 1 },
 			Raio = { MinRank = 1 },
 			MundoTransparente = { MinRank = 1 },
 			RaioFP = { MinRank = 1 },
@@ -656,7 +656,7 @@ GangsInfo = {
 			IceParadise = { MinRank = 1 },
 			FAHH = { MinRank = 1 },
 			CorteDoSol = { MinRank = 1 },
-			HinokaniKagura = { MinRank = 1 },
+			HinokamiKagura = { MinRank = 1 },
 			ExplosionFlash = { MinRank = 1 },
             BullThrow = { MinRank = 1 },
 		}
@@ -726,7 +726,7 @@ GangsInfo = {
 			[3] = { TextColor = Color3.new(0, 0, 0), TextStrokeColor = Color3.fromRGB(85, 0, 0) },
 		},
 		GangItens = {
-			SusanooEspada = { MinRank = 1 },
+			['Susanoo Sword']  = { MinRank = 1 },
 			Susanoo = { MinRank = 1 },
 			Colateral = { MinRank = 1 },
 			Kokusen = { MinRank = 1 },
@@ -803,7 +803,7 @@ GangsInfo = {
 			Kokusen = { MinRank = 1 },
 			Rinnegan = { MinRank = 1 },
 			CorteDiabolico = { MinRank = 1 },
-			SusanooEspada = { MinRank = 1 },
+			['Susanoo Sword']  = { MinRank = 1 },
 			Colateral = { MinRank = 1 },
 		}
 	};
