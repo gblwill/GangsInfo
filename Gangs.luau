@@ -225,7 +225,7 @@ GangsInfo = {
         GangItens = {
             Soco = { MinRank = { 
 				MinRank = 1, 
-				Knockback = 65,
+				Knockback = 100,
 			},
         }
     };
