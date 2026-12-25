@@ -222,12 +222,12 @@ GangsInfo = {
             [2] = { TextColor = Color3.fromRGB(255, 255, 255), TextStrokeColor = Color3.fromRGB(255, 255, 255) },
             [3] = { TextColor = Color3.fromRGB(255, 255, 255), TextStrokeColor = Color3.fromRGB(255, 255, 255) },
         },
-        GangItens = {
-            Soco = { 
-				MinRank = 1, 
-				Knockback = 100,
-			},
-        }
+GangItens = {
+    Soco = {
+        MinRank = 1,
+        Knockback = 100,
+    },
+}
     };
 
 	Amendobobos = {
