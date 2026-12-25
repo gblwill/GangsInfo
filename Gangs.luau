@@ -223,7 +223,10 @@ GangsInfo = {
             [3] = { TextColor = Color3.fromRGB(255, 255, 255), TextStrokeColor = Color3.fromRGB(255, 255, 255) },
         },
         GangItens = {
-            Soco = { MinRank = 1 },
+            Soco = { MinRank = { 
+				MinRank = 1, 
+				Knockback = 65,
+			},
         }
     };
 
