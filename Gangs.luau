@@ -50,7 +50,6 @@ GangsInfo = {
 		},
 		GangItens = {
 			Pisao = { MinRank = 255 },
-			DemonBash = { MinRank = 255 },
 			CorteDoSol = { MinRank = 1},
 			ShinraTensei = { MinRank = 1},
 			MundoTransparente = { MinRank = 1},
