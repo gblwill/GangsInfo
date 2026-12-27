@@ -39,7 +39,7 @@ GangsInfo = {
 
 	Akatsuki = {
 		GangName = "Akatsuki The Gang",
-		GroupID = 382504486,
+		GroupID = 33440819,
 		MinRank = 1,
 		Health = 10000,
 		Colors = {
