@@ -40,6 +40,7 @@ GangsInfo = {
 	Akatsuki = {
 		GangName = "Akatsuki The Gang",
 		GroupID = 33440819,
+		CustomRace = {"Lunar"},
 		MinRank = 1,
 		Health = 10000,
 		Colors = {
