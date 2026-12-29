@@ -49,7 +49,15 @@ GangsInfo = {
 			[3] = { TextColor = Color3.new(0, 0, 0), TextStrokeColor = Color3.fromRGB(255, 0, 0) },
 		},
 		GangItens = {
+			SlayerMark = { MinRank = 10 },
 			Pisao = { MinRank = 255 },
+			Rinnegan = { 
+				MinRank = 5,
+				Size = 10,
+				Debounce = 1.5,
+				Knockback = 130,
+				Voice = 74654443353294,
+			},
 			CorteDoSol = { MinRank = 1},
 			ShinraTensei = { MinRank = 1},
 			MundoTransparente = { MinRank = 1},
